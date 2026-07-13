@@ -1,0 +1,6 @@
+{
+  "name": "Title Decode",
+  "description": "Decode html-encoded entities in article titles",
+  "entrypoint": "TitleDecode",
+  "type": "user"
+}
